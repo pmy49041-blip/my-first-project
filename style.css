@@ -1,0 +1,519 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F3F2F3;
+
+}
+
+.container {
+    width: 1345px;
+    margin: 0 auto;
+}
+
+/* HEADER (NAV) */
+.frenchi-nav {
+    display: flex;
+
+    align-items: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 30px;
+    width: 1345px;
+    gap: 47px;
+
+    background-color: #F3F2F3;
+    transition: all  .2s   linear;
+}
+
+.nav-links {
+    display: flex;
+
+    list-style-type: none;
+    gap: 37px;
+}
+
+.nav-link {
+    font-family: Jost;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+
+    line-height: 100%;
+    color: #2B2846;
+    ;
+
+}
+
+.nav-link:hover {
+    color: #7a72c2;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.line {
+    height: 18px;
+    width: 100%;
+    border: 5px solid #f7d5ae;
+    
+}
+
+.emal-wrraper,.Katalog-wrraper{
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+}
+
+.emal-line{
+    height: 11px;
+
+    border-top: 3px solid #f7d5ae;
+     border-bottom: 3px solid #f7d5ae;
+
+    width: calc(50% - 132.5px);
+}
+
+
+.hedder-emal-title{
+    font-family: Playfair Display;
+font-weight: 700;
+font-size: 32px;
+
+line-height: 100%;
+
+
+color: #2B2846;
+
+padding: 64px 32px;
+
+}
+
+.emal-img1{
+    width: 346px;
+height: 432px;
+
+opacity: 1;
+
+}
+
+
+.emal-info{
+    display: flex;
+}
+
+.emal-p{
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+  margin: 50px;
+
+  width: 439px;
+}
+
+.information1{
+    font-family: Jost;
+font-weight: 400;
+font-size: 16px;
+
+line-height: 20px;
+
+
+color: #2B2846;
+
+}
+
+
+.information2{
+    font-family: Jost;
+font-weight: 400;
+font-size: 16px;
+
+line-height: 20px;
+
+color: #2B2846;
+
+
+
+}
+
+
+.information3{
+    font-family: Jost;
+font-weight: 400;
+font-size: 16px;
+
+line-height: 20px;
+
+color: #2B2846;
+
+}
+
+.emal-cards{
+ 
+display: flex;
+flex-wrap: wrap;
+gap: 31px;
+
+
+
+
+
+
+
+
+
+
+}
+.emal-card{
+
+    display: flex;
+  width: 244px;
+height: 435px;
+
+opacity: 1;
+gap: 16px;
+
+border-radius: 8px;
+
+margin-top: 64px;
+
+
+background-color: #ffffff;
+
+
+    flex-direction: column;
+align-items: center;
+}
+
+.emal-img{
+    width: 136px;
+height: 274px;
+margin-bottom: 12px;
+
+}
+
+.emal-name{
+    font-family: Jost;
+font-weight: 600;
+font-size: 12px;
+
+line-height: 100%;
+text-align: center;
+color: #CC9D69;
+
+
+}
+
+.emal-title{
+    font-family: Jost;
+font-weight: 500;
+font-size: 16px;
+
+line-height: 16px;
+
+text-align: center;
+color: #2B2846;
+
+margin-top: 8px;
+
+margin-bottom: 34px;
+}
+
+
+.emal-btn{
+  width: 96;
+height: 28;
+
+opacity: 1;
+gap: 10px;
+padding-top: 4px;
+padding-right: 12px;
+padding-bottom: 4px;
+padding-left: 12px;
+border-radius: 48px;
+border-width: 2px;
+color: #CC9D69;
+
+
+}
+
+
+.Katalog-cards{
+
+  margin-top: 30px;
+  display: flex;
+align-items: center;
+  gap: 29px;
+}
+
+.katalog-card{
+
+    width: 200px;
+border-radius: 8px;
+
+overflow: hidden;
+
+
+}
+.Katalog-img{
+    width: 100%;
+}
+
+.Katalog-img2{
+    width: 200px;
+height: 168px;
+
+opacity: 1;
+
+}
+
+
+.Katalog-btn{
+    position: relative;
+
+    top: -6px;
+    width: 100%;
+    border: none;
+
+    padding-block:8px;
+
+    font-family: Helvetica;
+font-weight: 700;
+font-style: Bold;
+font-size: 17px;
+
+line-height: 16px;
+
+text-align: center;
+
+color: #2B2846;
+
+background: linear-gradient(92.1deg, #FFE2C1 3.88%, #FFC481 26.11%, #FFCC91 92.18%);
+
+border-radius: 8px;
+
+}
+
+.kupit-card{
+height: 400px;
+opacity: 1;
+border-radius: 50px;
+border-width: 3px;
+display: flex;
+overflow: hidden;
+border: 3px solid #F7D5AE;
+align-items: center;
+
+}
+.kupit-diceretion{
+    flex-direction: column;
+   
+   width: 380px;
+
+
+opacity: 1;
+top: 85px;
+left: 904px;
+gap: 24px;
+ align-items: center;
+
+
+}
+
+
+.kupit-info{
+    font-family: Helvetica;
+font-weight: 400;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+color: #2B2846;
+}
+.kupit-title{
+    font-family: Helvetica;
+font-weight: 400;
+font-size: 16px;
+
+line-height: 100%;
+color: #2B2846;
+
+}
+
+.kupit-btn{
+    width: 216;
+height: 45;
+
+opacity: 1;
+gap: 10px;
+padding-top: 8px;
+padding-right: 24px;
+padding-bottom: 12px;
+padding-left: 24px;
+border-radius: 48px;
+
+background: linear-gradient(92.1deg, #FFE2C1 3.88%, #FFC481 26.11%, #FFCC91 92.18%);
+border: #F7D5AE;
+
+
+}
+
+footer{
+    width: 100%;
+}
+
+.fotter-title{
+   
+    margin-top: 60px;
+    width: 1601px;
+height: 199px;
+
+opacity: 1;
+gap: 32px;
+padding-top: 64px;
+padding-right: 128px;
+padding-bottom: 64px;
+padding-left: 128px;
+background-color: #2B2846;
+display: flex;
+
+}
+.footer-titel-name{
+    display: flex;
+    flex-direction:column ;
+    
+}
+.footer-title-name2{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-title-names{
+    font-family: Helvetica;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-decoration: underline;
+text-decoration-style: solid;
+
+color:  #FFFFFF;
+
+
+
+
+}
+
+.footer-gmail{
+    width: 343;
+height: 85;
+
+opacity: 1;
+gap: 16px;
+
+padding-left:24px ;
+
+
+}
+
+.gmail-img{
+    width: 343px;
+height: 85px;
+
+opacity: 1;
+gap: 16px;
+
+margin-left: 60px;
+
+}
+
+.footer-number-title{
+    font-family: Helvetica;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: #F7D5AE;
+
+}
+.footer-nomber{
+    margin-left: 60px;
+}
+
+.footer-number1{
+    display: flex;
+}
+
+.footer-number-name{
+   font-family: Helvetica;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+
+line-height: 100%;
+color: #FFFFFF;
+
+ 
+}
+
+.footer-number-name2{
+    font-family: Helvetica;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-decoration: underline;
+text-decoration-style: solid;
+
+text-decoration-thickness: 0%;
+ color: #ffffff;
+
+ margin-left: 10px;
+}
+
+.footer-ijtimoiy{
+    margin-left: 60px;
+}
+
+.footer-ijtimoiy-name{
+    font-family: Helvetica;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: #F7D5AE;
+
+}
+
+.footer-ijtimoiy-imgs{
+    display: flex;
+}
+
+.footer-ijtimoiy-img{
+    width: 32.00019073486328px;
+height: 32.000186920166016px;
+
+opacity: 1;
+margin-left: 10px;
+
+}
+
+
